@@ -1,23 +1,232 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>NoConference</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INSE 2027 – International No-Conference on Software Engineering</title>
+<meta name="description" content="INSE 2027 is a forum for software engineering papers generated entirely by large language models, submitted together with the full record of how they were produced. Organized and hosted by Constructor Labs, Bremen, June 2027.">
+<link rel="canonical" href="https://noconference.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:title" content="INSE 2027 – International No-Conference on Software Engineering">
+<meta property="og:description" content="Software engineering papers generated entirely by AI, with prompts and process on the record. Organized and hosted by Constructor Labs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noconference.com/">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <h1>Welcome to NoConference</h1>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/favicon.svg" alt=""><b>No<span>Conference</span></b></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#call">Call for papers</a></li>
+        <li><a href="#submission">Submission</a></li>
+        <li><a href="#dates">Dates</a></li>
+        <li><a class="hl" href="#fantagentic">Fantagentic workshop</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-    <p>Coming soon.</p>
+<main id="main">
 
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">INSE 2027 · International No-Conference on Software Engineering</p>
+    <h1>Papers written by AI. Process on the record.</h1>
+    <p class="lead">A forum for software engineering papers generated entirely by large language models, each submitted with the full account of how it was produced.</p>
+    <ul class="facts">
+      <li><b>June 2027</b>third week, tentative</li>
+      <li><b>Bremen, Germany</b>in person and online</li>
+      <li><b>7 March 2027</b>submission deadline</li>
+    </ul>
+    <a class="btn primary" href="#call">Call for papers</a>
+    <a class="btn ghost" href="assets/INSE2027-CallForPapers.pdf">Download the call (PDF)</a>
+    <p class="host">Organized and hosted by <a href="https://constructorlabs.org/">Constructor Labs</a>.</p>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Why a no-conference</h2>
+      <p>A lot of software engineering research text is now written, at least in part, by a generative AI tool. Many reviewers reject such papers on principle, for how they were produced, however good they are. Maybe that is the right call. But if the output holds up on its own merits, why should it matter that a person did not type every sentence?</p>
+      <p>We think that question deserves an answer, not a reflex. At INSE, researchers submit the strongest software engineering paper they can get out of a generative AI tool by knowing how to instruct it, and they show their work, prompts and all.</p>
+      <p>INSE is not a venue for human-authored research. It is a controlled setting for observing what current generation methods produce, how they produce it, and what role the resulting text plays in the submitting team's own work.</p>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <p class="tag">The paper</p>
+        <h3>Entirely generated</h3>
+        <p>A software engineering research paper, of at most 10 pages, whose text was produced by large language models.</p>
+      </div>
+      <div class="card">
+        <p class="tag">The dossier</p>
+        <h3>Fully documented</h3>
+        <p>Prompts, models, generation approach, cost, and the role the paper plays in the team's work.</p>
+      </div>
+      <div class="card">
+        <p class="tag">The book</p>
+        <h3>Analyzed afterwards</h3>
+        <p>Accepted submissions and their dossiers are part of the material analyzed in an upcoming book on AI-generated scientific papers in software engineering.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="call" class="alt">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Call for papers</h2>
+      <p>Instructing a generative AI tool in software engineering is not a matter of writing style. It means encoding the empirical-study design, the threats-to-validity discussion, the related-work framing and the other methodological choices of software engineering research into the prompts and the generation architecture, rather than leaving them to the tool's default output.</p>
+      <h3>Topics</h3>
+      <p>Any area of software engineering research, including but not limited to:</p>
+      <ul class="plain">
+        <li>requirements, design, and architecture</li>
+        <li>software testing, verification, and quality assurance</li>
+        <li>empirical software engineering and mining software repositories</li>
+        <li>software processes, project management, and human factors</li>
+        <li>program analysis, program repair, and code generation</li>
+        <li>AI and machine learning applied to software engineering tasks</li>
+      </ul>
+      <p>The paper does not have to be about generative AI. A paper on any software engineering topic is eligible, provided its text was produced by the process described in its generation dossier.</p>
+      <p><a href="assets/INSE2027-CallForPapers.pdf">Read the full call for papers (PDF)</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="submission">
+  <div class="wrap">
+    <h2>What to submit</h2>
+    <div class="cols">
+      <div class="card">
+        <p class="tag">Part 1</p>
+        <h3>The paper</h3>
+        <p>At most 10 pages, in the same format as ICSE: the <a href="https://www.acm.org/publications/proceedings-template">ACM Primary Article Template</a>, LaTeX or Word.</p>
+        <p>Every paper ends with an <strong>AI Generation Statement</strong>: the models or systems used and their versions, the generation approach, the role of the human team, and which claims, if any, a member of the team verified independently.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Part 2</p>
+        <h3>The generation dossier</h3>
+        <p>At most 10 pages, plain text or PDF, with:</p>
+        <ol class="plain">
+          <li>the full prompt sequence or transcript;</li>
+          <li>the models or architectures used, with version identifiers;</li>
+          <li>the generation approach: single-shot, iterative refinement, multi-agent, template-based, neuro-symbolic, or another named category;</li>
+          <li>the computational cost: token counts, processing time, and estimated monetary cost where available;</li>
+          <li>a short statement of the paper's actual role in the team's research or working environment.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Authorship and disclosure</h3>
+        <p>The people who designed and carried out the generation process are the authors and submitters of record. They are credited for oversight, prompt design and disclosure, not for the generated text. No AI system is listed as an author or co-author under any circumstance.</p>
+      </div>
+      <div>
+        <h3>Review</h3>
+        <p>The Program Committee reviews each submission against four criteria:</p>
+        <ol class="plain">
+          <li>internal coherence and completeness of the paper;</li>
+          <li>completeness and fidelity of the generation dossier;</li>
+          <li>technical plausibility of the claims within the paper's own stated method;</li>
+          <li>value as a case study for the later analysis of AI-generated research papers.</li>
+        </ol>
+        <p>Submissions are not evaluated for novelty or for the degree of human intellectual contribution.</p>
+      </div>
+    </div>
+    <p class="note">Upload instructions will be published here and sent to authors.</p>
+  </div>
+</section>
+
+<section id="dates" class="alt">
+  <div class="wrap">
+    <h2>Key dates and format</h2>
+    <table class="dates">
+      <tr><th>January 2027</th><td>Call for papers released</td></tr>
+      <tr><th>7 March 2027</th><td>Submission deadline</td></tr>
+      <tr><th>2 May 2027</th><td>Notification of decisions</td></tr>
+      <tr><th>30 May 2027</th><td>Final paper and generation dossier due</td></tr>
+      <tr><th>June 2027</th><td>Event, third week of June (tentative)</td></tr>
+    </table>
+    <div class="narrow" style="margin-top:28px">
+      <p>INSE takes place in conjunction with the <a href="https://ai4x.cc/">AI4X conference</a>, in a hybrid format. The in-person part is hosted at Constructor Labs and Constructor University, Bremen. Accepted submissions are presented and discussed during the event; presenting authors may attend in person or remotely.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fantagentic" class="dark">
+  <div class="wrap">
+    <p class="eyebrow">Special workshop</p>
+    <h2>Fantagentic: fiction about societies of AI agents</h2>
+    <div class="narrow">
+      <p>INSE 2027 hosts a special workshop on agentic fiction, in Italian <em>fantagentica</em>: fiction about societies of AI agents in which the rules that govern the agents are stated explicitly, based on research, and can be executed and tested.</p>
+      <p>The link with the no-conference is direct. INSE looks at research text produced by agents; agentic fiction uses stories to study what agents do when they work together, and declares every contribution the agents make.</p>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <h3>Paper</h3>
+        <p>A scientific paper states the idea and the rules the agents follow.</p>
+      </div>
+      <div class="card">
+        <h3>Novel</h3>
+        <p>A novel puts the rules into a human story, with people and consequences.</p>
+      </div>
+      <div class="card">
+        <h3>Replication package</h3>
+        <p>Open files let others run the agents and the scenario again.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:28px">Programme, date and call for contributions of the workshop will be announced here. More on the genre at <a href="https://fantagentic.com/">fantagentic.com</a>.</p>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <h2>People</h2>
+    <div class="people">
+      <div class="person">
+        <p class="role">General Chair</p>
+        <p class="name">Alexander Tormasov</p>
+      </div>
+      <div class="person">
+        <p class="role">Program Committee Chair</p>
+        <p class="name">Giancarlo Succi</p>
+      </div>
+      <div class="person">
+        <p class="role">Organizing Committee Chair</p>
+        <p class="name">Mariia Snigirieva</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:28px">The Program Committee will be listed here.</p>
+    <div class="narrow" style="margin-top:40px">
+      <h3>Organized and hosted by Constructor Labs</h3>
+      <p><a href="https://constructorlabs.org/">Constructor Labs</a> organizes and hosts INSE 2027. The in-person part takes place at Constructor Labs and Constructor University in Bremen, Germany.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <div class="narrow">
+      <h2>Contact</h2>
+      <p>Questions about the call: Stella Byon, INSE organizing committee, <a href="mailto:sbyun@constructor.university">sbyun@constructor.university</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>INSE 2027 · International No-Conference on Software Engineering</span>
+    <span>Organized and hosted by <a href="https://constructorlabs.org/">Constructor Labs</a></span>
+  </div>
+</footer>
 </body>
-
 </html>
